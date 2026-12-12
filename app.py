@@ -72,7 +72,7 @@ def load_sparsh_forcefield_model():
             config_name="default",
             overrides=[
                 "+experiment=downstream_task/forcefield/digit_dino",
-                "model=dino_vit",
+                "override data: digit",
             ],
         )
 
