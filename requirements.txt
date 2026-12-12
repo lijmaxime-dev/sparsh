@@ -1,0 +1,11 @@
+streamlit
+torch
+torchvision
+timm
+hydra-core
+omegaconf
+huggingface_hub
+opencv-python-headless
+matplotlib
+numpy
+Pillow
