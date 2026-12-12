@@ -70,7 +70,10 @@ def load_sparsh_forcefield_model():
     ):
         cfg = compose(
             config_name="default",
-            overrides=["+experiment=downstream_task/forcefield/digit_dino"],
+            overrides=[
+                "+experiment=downstream_task/forcefield/digit_dino",
+                "model=dino_vit",
+            ],
         )
 
     model = instantiate(cfg.task.model)
